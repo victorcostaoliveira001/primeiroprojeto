@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Velha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Jogo da Velha</h1>
+        <p>Dois jogadores: X começa, depois é a vez do O.</p>
+        <h2 id="mensagem" aria-live="polite">Vez do jogador X</h2>
+
+        <div class="tabuleiro">
+            <button class="casa" onclick="jogar(0)"></button>
+            <button class="casa" onclick="jogar(1)"></button>
+            <button class="casa" onclick="jogar(2)"></button>
+            <button class="casa" onclick="jogar(3)"></button>
+            <button class="casa" onclick="jogar(4)"></button>
+            <button class="casa" onclick="jogar(5)"></button>
+            <button class="casa" onclick="jogar(6)"></button>
+            <button class="casa" onclick="jogar(7)"></button>
+            <button class="casa" onclick="jogar(8)"></button>
+        </div>
+
+        <button onclick="reiniciar()">Reiniciar partida</button>
+    </main>
+    <script src="style.js"></script>
+</body>
+</html>
